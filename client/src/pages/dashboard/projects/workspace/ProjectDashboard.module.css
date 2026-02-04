@@ -1,0 +1,415 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* METRICS ROW */
+.metricsRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+}
+
+.metricCard {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 24px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+}
+
+.metricHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.label {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #A0AEC0;
+    letter-spacing: 0.5px;
+}
+
+/* Progress Circle */
+.progressCircleWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+}
+
+.progressText {
+    display: flex;
+    flex-direction: column;
+}
+
+.bigPercent {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--secondary);
+    line-height: 1;
+}
+
+.positiveTrend {
+    font-size: 0.75rem;
+    color: #48BB78;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.circleGraphic {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circularChart {
+    display: block;
+    margin: 10px auto;
+    max-width: 100%;
+    max-height: 250px;
+}
+
+.circleBg {
+    fill: none;
+    stroke: #EDF2F7;
+    stroke-width: 3.8;
+}
+
+.circle {
+    fill: none;
+    stroke: var(--primary);
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    /* transition: stroke-dasharray 0.3s ease; */
+}
+
+.phaseLabel {
+    position: absolute;
+    font-size: 0.5rem;
+    font-weight: 800;
+    color: var(--secondary);
+    background: white;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+/* Evidence Card */
+.blueIcon {
+    background: #EBF8FF;
+    color: #3182CE;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.metricBody {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bigNumber {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--secondary);
+}
+
+.validatorRow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.validatorAvatars {
+    display: flex;
+}
+
+.vAvatar {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #CBD5E0;
+    border: 2px solid white;
+    margin-left: -6px;
+}
+
+.vAvatar:first-child {
+    margin-left: 0;
+}
+
+.validatorText {
+    font-size: 0.75rem;
+    color: #718096;
+}
+
+/* Milestone Card */
+.orangeIcon {
+    background: #FFEDD5;
+    color: #DD6B20;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.milestoneTarget {
+    font-size: 0.8rem;
+    color: #718096;
+}
+
+.timelineBar {
+    width: 100%;
+    height: 6px;
+    background: #EDF2F7;
+    border-radius: 3px;
+    margin-top: 8px;
+}
+
+.timelineFill {
+    height: 100%;
+    background: #F6AD55;
+    border-radius: 3px;
+}
+
+/* CHARTS ROW */
+.chartsRow {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 24px;
+}
+
+.chartCardLarge,
+.chartCardSmall {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.chartHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.chartTitle {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--secondary);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.chartSelect {
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    color: #718096;
+}
+
+.chartArea {
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chartPlaceholder {
+    flex: 1;
+    background: #F7FAFC;
+    /* Placeholder */
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.weekLabels {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10%;
+    font-size: 0.7rem;
+    color: #A0AEC0;
+}
+
+.infoIcon {
+    color: #A0AEC0;
+    cursor: pointer;
+}
+
+.barsList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.barLabelRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--secondary);
+    margin-bottom: 6px;
+}
+
+.barBg {
+    width: 100%;
+    height: 8px;
+    background: #F7FAFC;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.barFill {
+    height: 100%;
+    border-radius: 4px;
+}
+
+.fillOrange {
+    background: var(--primary);
+}
+
+.fillDark {
+    background: var(--secondary);
+}
+
+.fillGreen {
+    background: #48BB78;
+}
+
+.fillBlue {
+    background: #4299E1;
+}
+
+/* HIGHLIGHTS */
+.highlightsSection {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.sectionTitle {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--secondary);
+    letter-spacing: 0.5px;
+    margin-bottom: 24px;
+}
+
+.highlightList {
+    display: flex;
+    flex-direction: column;
+}
+
+.highlightItem {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.highlightItem:last-child {
+    border-bottom: none;
+}
+
+.highlightIconGreen {
+    width: 40px;
+    height: 40px;
+    background: #F0FFF4;
+    color: #48BB78;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin-right: 16px;
+}
+
+.highlightIconBlue {
+    width: 40px;
+    height: 40px;
+    background: #EBF8FF;
+    color: #4299E1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin-right: 16px;
+}
+
+.highlightContent {
+    flex: 1;
+}
+
+.highlightContent h4 {
+    font-size: 0.95rem;
+    color: var(--secondary);
+    margin-bottom: 4px;
+}
+
+.highlightContent p {
+    font-size: 0.8rem;
+    color: #718096;
+}
+
+.highlightMeta {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.hashTag {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.hash {
+    fontSize: 0.75rem;
+    color: #A0AEC0;
+    font-family: monospace;
+}
+
+.statusVerified {
+    fontSize: 0.6rem;
+    color: #48BB78;
+    font-weight: 800;
+}
+
+.badgeOrange {
+    background: #FFEDD5;
+    color: #C05621;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+
+.badgeBlue {
+    background: #EBF8FF;
+    color: #2B6CB0;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 12px;
+}
+
+.arrow {
+    color: #CBD5E0;
+}

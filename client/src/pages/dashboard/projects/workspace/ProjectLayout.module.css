@@ -1,0 +1,120 @@
+.workspaceContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 80px);
+    /* Subtract top bar */
+}
+
+.projectHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+}
+
+.breadcrumbRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.crumb {
+    color: #718096;
+    font-size: 0.95rem;
+}
+
+.separator {
+    color: #CBD5E0;
+}
+
+.projectName {
+    font-size: 1.1rem;
+    color: var(--secondary);
+    font-weight: 800;
+    margin: 0;
+}
+
+.statusBadge {
+    background: #FFEDD5;
+    /* Light orange */
+    color: #C05621;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.iconBtn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #A0AEC0;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.shareBtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+}
+
+.shareBtn::before {
+    content: "🔗";
+    /* Simple share icon replacement */
+    font-size: 0.9rem;
+}
+
+/* TABS */
+.tabsContainer {
+    display: flex;
+    gap: 32px;
+    border-bottom: 2px solid #E2E8F0;
+    margin-bottom: 32px;
+}
+
+.tab {
+    padding: 12px 0;
+    color: #718096;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.2s;
+}
+
+.tab:hover {
+    color: var(--secondary);
+}
+
+.activeTab {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.activeTab::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--primary);
+}
+
+.contentArea {
+    flex: 1;
+    overflow-y: auto;
+    padding-bottom: 40px;
+}

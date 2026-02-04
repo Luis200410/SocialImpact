@@ -1,0 +1,278 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.breadcrumbs {
+    font-size: 0.75rem;
+    color: #A0AEC0;
+    margin-bottom: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.separator {
+    margin: 0 8px;
+}
+
+.crumbActive {
+    color: var(--secondary);
+}
+
+.headerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 32px;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: var(--secondary);
+    margin-bottom: 12px;
+    font-weight: 800;
+}
+
+.facilitator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #4A5568;
+}
+
+.avatar {
+    width: 24px;
+    height: 24px;
+    background: #E2E8F0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+}
+
+.ctaBtn {
+    padding: 12px 32px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+}
+
+.heroImage {
+    width: 100%;
+    height: 350px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 40px;
+    background: #CBD5E0;
+}
+
+.heroImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.section {
+    margin-bottom: 48px;
+}
+
+.sectionTitle {
+    color: var(--primary);
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.text {
+    color: #4A5568;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.objectivesGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.objectiveCard {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    gap: 16px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.checkIcon {
+    width: 24px;
+    height: 24px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+    font-size: 0.8rem;
+}
+
+.objectiveCard p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #4A5568;
+    line-height: 1.5;
+}
+
+.methodCard {
+    background: #1A202C;
+    color: white;
+    padding: 32px;
+    border-radius: 16px;
+    display: flex;
+    gap: 24px;
+}
+
+.methodIcon {
+    width: 48px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.methodCard h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.methodCard p {
+    color: #A0AEC0;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* SIDEBAR INFO */
+.infoCard {
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.infoTitle {
+    font-size: 1.1rem;
+    color: var(--secondary);
+    margin-bottom: 24px;
+    font-weight: 800;
+}
+
+.infoItem {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.infoIcon {
+    color: #A0AEC0;
+    font-size: 1.2rem;
+}
+
+.infoLabel {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: #A0AEC0;
+    margin-bottom: 4px;
+    letter-spacing: 1px;
+}
+
+.infoValue {
+    font-weight: 700;
+    color: var(--secondary);
+    font-size: 0.95rem;
+}
+
+.divider {
+    height: 1px;
+    background: #E2E8F0;
+    margin: 32px 0;
+}
+
+.accHeader {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #718096;
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+}
+
+.certCard {
+    background: #1C2333;
+    border-radius: 8px;
+    padding: 16px;
+    color: white;
+    border-left: 4px solid #F6E05E;
+    margin-bottom: 24px;
+}
+
+.certLabel {
+    font-size: 0.6rem;
+    color: #F6E05E;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.certTitle {
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.compLabel {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: #A0AEC0;
+    margin-bottom: 12px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    background: #F7FAFC;
+    border: 1px solid #E2E8F0;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #4A5568;
+}
+
+@media (max-width: 1024px) {
+    .contentGrid {
+        grid-template-columns: 1fr;
+    }
+}

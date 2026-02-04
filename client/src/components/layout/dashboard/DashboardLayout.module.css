@@ -1,0 +1,100 @@
+.container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #F8F9FA;
+    /* Light gray bg */
+}
+
+.contentArea {
+    flex: 1;
+    margin-left: 80px;
+    /* Sidebar width (collapsed) */
+    display: flex;
+    flex-direction: column;
+}
+
+.topHeader {
+    height: 80px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.searchWrapper {
+    display: flex;
+    align-items: center;
+    background: #F1F5F9;
+    padding: 10px 16px;
+    border-radius: 8px;
+    width: 400px;
+}
+
+.searchIcon {
+    margin-right: 8px;
+    opacity: 0.5;
+}
+
+.searchInput {
+    background: transparent;
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 0.95rem;
+    color: var(--secondary);
+}
+
+.headerRight {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.roleToggle {
+    background: #EBE5DF;
+    padding: 4px;
+    border-radius: 8px;
+    display: flex;
+}
+
+.toggleActive {
+    background: white;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: var(--secondary);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+}
+
+.toggleInactive {
+    background: transparent;
+    border: none;
+    padding: 6px 16px;
+    color: #718096;
+    font-weight: 600;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.iconButton {
+    font-size: 1.2rem;
+    cursor: pointer;
+    position: relative;
+    color: var(--secondary);
+}
+
+.iconButton:hover {
+    color: var(--primary);
+}
+
+.scrollableContent {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+    height: calc(100vh - 80px);
+}

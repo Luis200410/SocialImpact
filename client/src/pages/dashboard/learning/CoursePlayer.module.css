@@ -1,0 +1,419 @@
+.container {
+    display: flex;
+    height: 100vh;
+    background: #F9FAFB;
+    overflow: hidden;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 350px;
+    background: white;
+    border-right: 1px solid #E2E8F0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    z-index: 10;
+}
+
+.sidebarHeader {
+    padding: 24px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.brand {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon {
+    color: var(--primary);
+}
+
+.progressSection {
+    padding: 24px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.progressLabels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #A0AEC0;
+    margin-bottom: 8px;
+}
+
+.progressBar {
+    height: 6px;
+    background: #EDF2F7;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progressFill {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 4px;
+}
+
+.moduleList {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.moduleItem {
+    padding: 24px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.moduleHeader {
+    display: flex;
+    gap: 12px;
+}
+
+.checkIcon {
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.playIcon {
+    color: var(--primary);
+    font-size: 1.2rem;
+}
+
+.lockIcon {
+    color: #CBD5E0;
+}
+
+.moduleInfo h4 {
+    font-size: 0.95rem;
+    color: var(--secondary);
+    margin-bottom: 4px;
+    margin-top: 4px;
+}
+
+.moduleInfo p {
+    font-size: 0.8rem;
+    color: #718096;
+    line-height: 1.4;
+}
+
+.modLabel {
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: #A0AEC0;
+}
+
+.modLabelActive {
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.result {
+    display: block;
+    font-size: 0.75rem;
+    margin-top: 8px;
+    color: #2D3748;
+}
+
+.active {
+    background: #FFFBF6;
+    /* Light orange tint */
+    border-left: 3px solid var(--primary);
+}
+
+.lessons {
+    margin-top: 16px;
+    margin-left: 20px;
+}
+
+.lesson {
+    padding: 10px;
+    font-size: 0.85rem;
+    color: #4A5568;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-bottom: 4px;
+}
+
+.lesson:hover {
+    background: rgba(0, 0, 0, 0.03);
+}
+
+.lessonActive {
+    background: #FEEBC8;
+    color: #744210;
+    font-weight: 600;
+}
+
+.footerLink {
+    padding: 16px;
+    border-top: 1px solid #E2E8F0;
+}
+
+.backLink {
+    text-decoration: none;
+    color: #718096;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.topBar {
+    height: 60px;
+    background: white;
+    border-bottom: 1px solid #E2E8F0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 32px;
+}
+
+.breadcrumbs {
+    font-size: 0.8rem;
+    color: #718096;
+}
+
+.breadcrumbs b {
+    color: var(--secondary);
+}
+
+.topRight {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.miniProgress {
+    text-align: right;
+    font-size: 0.65rem;
+    color: #A0AEC0;
+}
+
+.miniProgress b {
+    color: var(--primary);
+    font-size: 0.9rem;
+    margin-left: 8px;
+}
+
+.settingsIcon {
+    cursor: pointer;
+    color: #CBD5E0;
+}
+
+.videoArea {
+    background: #1A202C;
+    padding: 32px 64px;
+}
+
+.videoPlaceholder {
+    background: #2D3748;
+    /* Placeholder for video */
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.playBtnLarge {
+    width: 80px;
+    height: 80px;
+    background: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(232, 111, 44, 0.4);
+}
+
+.videoControls {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.timeline {
+    height: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 2px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.timeFill {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 2px;
+}
+
+.controlRow {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.timeText {
+    font-size: 0.8rem;
+    flex: 1;
+}
+
+.full {
+    margin-left: auto;
+    cursor: pointer;
+}
+
+/* CONTENT BODY */
+.contentBody {
+    padding: 40px 64px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.bodyHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 32px;
+}
+
+.bodyHeader h1 {
+    font-size: 2rem;
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+.subtext {
+    color: #4A5568;
+    font-size: 1.1rem;
+    max-width: 600px;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btnOutline {
+    border: 1px solid var(--primary);
+    background: transparent;
+    color: var(--primary);
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btnSolid {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.learnCard {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 32px;
+}
+
+.learnCard h2 {
+    font-size: 1.2rem;
+    color: var(--secondary);
+    margin-bottom: 12px;
+}
+
+.learnCard p {
+    color: #4A5568;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.cardGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.miniCard {
+    background: #F8F9FA;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #EDF2F7;
+}
+
+.labelColor {
+    font-size: 0.65rem;
+    color: var(--primary);
+    font-weight: 800;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.miniCard h4 {
+    margin-bottom: 4px;
+    color: #2D3748;
+}
+
+.miniCard p {
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.coLabLink {
+    padding: 24px;
+    background: #FFFBF6;
+    border: 1px solid #FEEBC8;
+    border-radius: 12px;
+    display: flex;
+    gap: 16px;
+}
+
+.linkLabel {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #2D3748;
+}
+
+.linkArrow {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-top: 8px;
+    display: inline-block;
+}

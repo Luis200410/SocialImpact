@@ -1,0 +1,513 @@
+.dashboard {
+    background-color: #151925;
+    /* Dark Theme BG */
+    min-height: 100vh;
+    color: #E2E8F0;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    height: 70px;
+    background: #1A202C;
+    border-bottom: 1px solid #2D3748;
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+}
+
+.logoIcon {
+    background: var(--primary);
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.searchBar {
+    color: #718096;
+    font-family: monospace;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    border-left: 1px solid #4A5568;
+    padding-left: 16px;
+}
+
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.sponsor {
+    text-align: right;
+    font-size: 0.7rem;
+    color: var(--primary);
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+}
+
+.sponsor span {
+    color: #718096;
+    font-family: monospace;
+}
+
+.bell {
+    background: #2D3748;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 32px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.challengeCard {
+    background: #1A202C;
+    border-radius: 12px;
+    padding: 24px 32px;
+    margin-bottom: 32px;
+    border: 1px solid #2D3748;
+}
+
+.challengeMeta {
+    display: flex;
+    gap: 16px;
+    font-size: 0.75rem;
+    margin-bottom: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.badgeOrange {
+    background: rgba(243, 125, 48, 0.2);
+    color: var(--primary);
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.timer {
+    color: #A0AEC0;
+}
+
+.challengeHeaderRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.challengeTitle {
+    font-size: 2rem;
+    color: white;
+}
+
+.challengeActions {
+    display: flex;
+    gap: 12px;
+}
+
+.btnOutline {
+    background: transparent;
+    border: 1px solid #4A5568;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.btnSolid {
+    background: var(--primary);
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.tags {
+    display: flex;
+    gap: 24px;
+    font-size: 0.8rem;
+    color: #A0AEC0;
+    font-weight: 600;
+}
+
+/* CONTENT GRID */
+.contentGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 32px;
+}
+
+.listHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.listHeader h3 {
+    font-size: 1.2rem;
+    color: white;
+}
+
+.uiFilter {
+    background: transparent;
+    border: none;
+    color: #718096;
+    font-size: 0.7rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.neuralStatus {
+    font-size: 0.75rem;
+    color: #4CAF50;
+    margin-bottom: 16px;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.candidateCard {
+    background: #1C2333;
+    border: 1px solid #2D3748;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.candidateCard:hover {
+    border-color: #4A5568;
+}
+
+.selectedCard {
+    border-color: #4A5568;
+    background: #232B3E;
+}
+
+.cardLeft {
+    position: relative;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    background: #2D3748;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.checkIcon {
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    background: white;
+    color: var(--primary);
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.cardInfo {
+    flex: 1;
+}
+
+.nameRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 6px;
+}
+
+.nameRow h4 {
+    font-size: 1.1rem;
+    color: white;
+}
+
+.roleBadge {
+    background: #2D3748;
+    font-size: 0.6rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #A0AEC0;
+}
+
+.statsRow {
+    color: #A0AEC0;
+    font-size: 0.8rem;
+    display: flex;
+    gap: 16px;
+}
+
+.statsRow b {
+    color: #CBD5E0;
+}
+
+.scoreBox {
+    text-align: right;
+}
+
+.scoreVal {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #CBD5E0;
+    line-height: 1;
+}
+
+.selectedCard .scoreVal {
+    color: var(--primary);
+}
+
+.scoreLabel {
+    font-size: 0.65rem;
+    color: #718096;
+    font-weight: 700;
+}
+
+.viewMore {
+    text-align: center;
+    color: #718096;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-top: 24px;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+/* DETAILS COLUMN */
+.detailCard {
+    background: #1C2333;
+    border: 1px solid #2D3748;
+    border-radius: 16px;
+    padding: 32px;
+    height: 100%;
+}
+
+.detailHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.avatarLarge {
+    width: 80px;
+    height: 80px;
+    background: #2D3748;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+
+.affinityBadge {
+    text-align: right;
+    background: #3B2E24;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #7B4B28;
+}
+
+.bigScore {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.smallLabel {
+    font-size: 0.6rem;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.detailName {
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.detailDesc {
+    font-size: 0.9rem;
+    color: #A0AEC0;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.badgesRow {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.badgeItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.65rem;
+    color: #718096;
+    font-weight: 700;
+}
+
+.badgeIcon {
+    width: 40px;
+    height: 40px;
+    background: #2D3748;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #63B3ED;
+}
+
+.badgeItem:nth-child(2) .badgeIcon {
+    color: var(--primary);
+}
+
+.badgeItem:nth-child(3) .badgeIcon {
+    color: #805AD5;
+}
+
+.sectionDivider {
+    font-size: 0.7rem;
+    color: #4A5568;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #2D3748;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    margin-top: 24px;
+}
+
+.infoRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #A0AEC0;
+    margin-bottom: 8px;
+}
+
+.textOrange {
+    color: var(--primary);
+}
+
+.statBar {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #A0AEC0;
+    margin-bottom: 8px;
+    padding: 6px 0;
+}
+
+.statVal {
+    color: white;
+    font-weight: 700;
+}
+
+.onboardBtn {
+    margin-top: 32px;
+    margin-bottom: 12px;
+    font-weight: 800;
+}
+
+.fullViewBtn {
+    width: 100%;
+    background: transparent;
+    border: 1px solid #2D3748;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.fullViewBtn:hover {
+    background: #2D3748;
+}
+
+/* Footer */
+.footer {
+    border-top: 1px solid #2D3748;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    color: #718096;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.footerLeft {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.codeText {
+    font-family: monospace;
+    font-weight: normal;
+}
+
+.footerRight {
+    display: flex;
+    gap: 32px;
+}
+
+@media (max-width: 1100px) {
+    .contentGrid {
+        grid-template-columns: 1fr;
+    }
+}

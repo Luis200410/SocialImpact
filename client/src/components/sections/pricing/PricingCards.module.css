@@ -1,0 +1,128 @@
+.section {
+    padding: 0 0 80px;
+    background-color: var(--bg-light);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.card {
+    background: var(--white);
+    border-radius: 16px;
+    padding: 40px 32px;
+    position: relative;
+    border: 1px solid #E2E8F0;
+    transition: transform 0.3s ease;
+}
+
+.highlighted {
+    border: 2px solid var(--primary);
+    box-shadow: 0 20px 40px rgba(243, 125, 48, 0.1);
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.badge {
+    position: absolute;
+    top: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 20px;
+}
+
+.planName {
+    font-size: 1.25rem;
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+.priceRow {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.price {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--secondary);
+    font-family: var(--font-heading);
+}
+
+.frequency {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.desc {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+    line-height: 1.5;
+}
+
+.features {
+    list-style: none;
+    margin-bottom: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.featureItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.checkIcon {
+    color: var(--primary);
+    font-weight: bold;
+    width: 20px;
+    display: inline-block;
+    text-align: center;
+}
+
+.disabled {
+    color: #A0AEC0;
+    text-decoration: line-through;
+}
+
+.disabled .checkIcon {
+    color: #CBD5E0;
+    text-decoration: none;
+}
+
+.outlineBtn {
+    border-color: var(--secondary);
+    color: var(--secondary);
+}
+
+.outlineBtn:hover {
+    background-color: var(--secondary);
+    color: var(--white);
+}
+
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .highlighted {
+        transform: scale(1);
+    }
+}

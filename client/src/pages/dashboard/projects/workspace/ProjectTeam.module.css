@@ -1,0 +1,363 @@
+.container {
+    display: flex;
+    gap: 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    width: 100%;
+}
+
+.table {
+    flex: 1;
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    padding: 16px 24px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.userCell {
+    flex: 2;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.avatar {
+    width: 32px;
+    height: 32px;
+    background: #CBD5E0;
+    border-radius: 50%;
+}
+
+.avatar2 {
+    width: 32px;
+    height: 32px;
+    background: #4299E1;
+    border-radius: 50%;
+}
+
+.userCell h4 {
+    font-size: 0.9rem;
+    margin: 0;
+    color: var(--secondary);
+}
+
+.userCell span {
+    font-size: 0.8rem;
+    color: #718096;
+}
+
+.roleCell {
+    flex: 1;
+}
+
+.roleBadge {
+    background: #FFEDD5;
+    color: #C05621;
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.roleBadgePrimary {
+    background: var(--secondary);
+    color: white;
+    font-size: 0.7rem;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.permCell {
+    flex: 1;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.greenText {
+    color: #48BB78;
+}
+
+.grayText {
+    color: #A0AEC0;
+}
+
+.actionCell {
+    flex: 0.5;
+    text-align: right;
+}
+
+.editBtn {
+    background: #F7FAFC;
+    border: 1px solid #E2E8F0;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    color: #4A5568;
+}
+
+.statsPanel {
+    width: 300px;
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #E2E8F0;
+    height: fit-content;
+}
+
+.statsPanel h4 {
+    color: #718096;
+    font-size: 0.8rem;
+    margin-bottom: 16px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.statBig {
+    margin-bottom: 24px;
+}
+
+.statBig span {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--secondary);
+    display: block;
+    line-height: 1;
+}
+
+.statBig small {
+    font-size: 0.7rem;
+    color: #A0AEC0;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.search {
+    padding: 8px 12px;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    width: 250px;
+    margin-right: 16px;
+}
+
+/* ... previous styles ... */
+
+.actions {
+    display: flex;
+    align-items: center;
+}
+
+/* ROLES BREAKDOWN */
+.rolesBreakdown {
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid #F1F5F9;
+}
+
+.breakdownTitle {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #A0AEC0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.breakdownItem {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+    color: #4A5568;
+    font-weight: 500;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+.dotBlue {
+    background: var(--secondary);
+}
+
+.dotOrange {
+    background: #ED8936;
+}
+
+.dotGray {
+    background: #CBD5E0;
+}
+
+/* EVIDENCE LOG */
+.evidenceContainer {
+    display: flex;
+    gap: 32px;
+}
+
+.evidenceMain {
+    flex: 1;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #E2E8F0;
+    overflow: hidden;
+}
+
+.pageTitle {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--secondary);
+    margin-bottom: 24px;
+}
+
+.evidenceHeader {
+    background: #F8F9FA;
+    padding: 16px 24px;
+    border-bottom: 1px solid #E2E8F0;
+    display: flex;
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #718096;
+}
+
+.colHash {
+    flex: 1.5;
+}
+
+.colTime {
+    flex: 1.5;
+}
+
+.colUser {
+    flex: 2;
+}
+
+.colActivity {
+    flex: 2.5;
+}
+
+.colStatus {
+    flex: 1.5;
+    text-align: right;
+}
+
+.evidenceRow {
+    display: flex;
+    align-items: center;
+    padding: 16px 24px;
+    border-bottom: 1px solid #F1F5F9;
+    transition: background 0.1s;
+}
+
+.evidenceRow:hover {
+    background: #FAFAFA;
+}
+
+.hashMono {
+    font-family: monospace;
+    font-size: 0.8rem;
+    color: #4A5568;
+    background: #F7FAFC;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+.timeText {
+    font-size: 0.85rem;
+    color: #4A5568;
+}
+
+.userWrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.miniAvatar {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #CBD5E0;
+}
+
+.userName {
+    font-size: 0.85rem;
+    color: var(--secondary);
+    font-weight: 600;
+}
+
+.activityText {
+    font-size: 0.85rem;
+    color: #2D3748;
+}
+
+.docLink {
+    color: #3182CE;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.verifiedBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #F0FFF4;
+    color: #2F855A;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+/* EVIDENCE STATS */
+.evidenceSidebar {
+    width: 280px;
+}
+
+.sideCard {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.sideTitle {
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--secondary);
+    margin-bottom: 16px;
+}
+
+.sideStatRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 0.85rem;
+    color: #4A5568;
+}
+
+.statVal {
+    font-weight: 700;
+    color: var(--secondary);
+}
+
+.greenVal {
+    color: #48BB78;
+}

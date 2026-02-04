@@ -1,0 +1,182 @@
+.sidebar {
+    background-color: #1A202C;
+    color: #A0AEC0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 16px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 50;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.collapsed {
+    width: 80px;
+}
+
+.expanded {
+    width: 260px;
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    height: 40px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.leafIcon {
+    font-size: 1.5rem;
+    color: white;
+    min-width: 48px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.brandName {
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.brandSub {
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.navItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    color: #A0AEC0;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    height: 48px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.collapsed .navItem {
+    justify-content: center;
+    padding: 0;
+}
+
+.navItem:hover {
+    color: white;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Active State Design based on image */
+.active {
+    background: var(--primary) !important;
+    color: white !important;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(243, 125, 48, 0.3);
+}
+
+.icon {
+    font-size: 1.2rem;
+    min-width: 24px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navText {
+    opacity: 0;
+    animation: fadeIn 0.2s forwards;
+    animation-delay: 0.1s;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+.settingsGroup {
+    flex: 1;
+}
+
+.groupLabel {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #4A5568;
+    margin-bottom: 16px;
+    padding-left: 12px;
+    white-space: nowrap;
+}
+
+.userFooter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    margin-top: auto;
+    text-decoration: none;
+    transition: background 0.2s;
+    height: 56px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.collapsed .userFooter {
+    justify-content: center;
+    background: transparent;
+}
+
+.userFooter:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.avatarSmall {
+    width: 36px;
+    height: 36px;
+    background: #CBD5E0;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.userInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.userName {
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.userRole {
+    font-size: 0.7rem;
+}

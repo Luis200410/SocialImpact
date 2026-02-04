@@ -1,0 +1,120 @@
+.container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.sidebar {
+    width: 45%;
+    background-color: #1A202C;
+    /* Dark Navy */
+    color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    margin-bottom: 80px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logoIcon {
+    color: var(--primary);
+    font-size: 1.5rem;
+}
+
+.sidebarContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sidebarFooter {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.4);
+    font-family: monospace;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.statusDot {
+    color: #4CAF50;
+}
+
+.version {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.main {
+    flex: 1;
+    background-color: #F8FAFC;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px;
+    position: relative;
+}
+
+.footerLinks {
+    position: absolute;
+    bottom: 40px;
+    display: flex;
+    gap: 32px;
+    font-size: 0.7rem;
+    color: #A0AEC0;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.footerLinks a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.2s;
+}
+
+.footerLinks a:hover {
+    color: var(--secondary);
+}
+
+@media (max-width: 968px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: 300px;
+        padding: 40px;
+    }
+
+    .main {
+        padding: 40px;
+    }
+
+    .footerLinks {
+        position: static;
+        margin-top: 40px;
+    }
+}
